@@ -126,10 +126,6 @@ console.log(nomeExibicao);
 console.log(pontos);
 
 
-
-
-
-
 /* ==========================================================================
    BLOCO 4: FUNDAMENTOS DO ASSINCRONISMO (EVENT LOOP & setTimeout)
    ==========================================================================
@@ -143,5 +139,11 @@ console.log(pontos);
    ========================================================================== */
 
 // Escreva o código do Bloco 4 abaixo:
+
+console.log("1. Iniciando busca no servidor...")
+setTimeout(()=> {
+  console.log("2. Dados recebidos do servidor com sucesso!")
+},)
+console.log("3. Interface continua responsiva enquanto aguarda...")
 
 
